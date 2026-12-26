@@ -4,7 +4,7 @@ Stav k 26. 12. 2026 (generuje `python tools/prehled.py`).
 
 - **5569 knih** (matrika 5399, sčítání lidu 73, pozemková kniha 46, soupis poddaných 13, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, rejstřík 3, noviny 3, kniha smluv 3, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, urbář 1, kronika 1, náhrobky 1)
 - **33 806 stran** převedených strojově (PERO OCR), **6 750 024 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **378 981 zápisů přečtených očima**: narození 153052, sňatky 59514, úmrtí 121347, převody gruntů 1354, soupisy 5903, katastrální mapy 42, jiné 37769
+- **378 982 zápisů přečtených očima**: narození 153053, sňatky 59514, úmrtí 121347, převody gruntů 1354, soupisy 5903, katastrální mapy 42, jiné 37769
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -5275,7 +5275,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nasobůrky, Odrlice, Rozvadovice, Sobáčov, Víska 1759–1784, sign. Ch I 5, inv. č. 6301](https://digi.archives.cz/da/permalink?xid=be965a98-f13c-102f-8255-0050568c0263) | matrika | 1759–1784 |  |  | 6 (N 6) |
 | [N Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nasobůrky, Odrlice, Rozvadovice, Sobáčov, Víska 1720–1758, sign. Ch I 4, inv. č. 6300](https://digi.archives.cz/da/permalink?xid=be965b24-f13c-102f-8255-0050568c0263) | matrika | 1720–1758 |  |  | 5 (N 5) |
 | [N Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nasobůrky, Nová Ves, Odrlice, Rozvadovice, Sobáčov, Víska 1666–1707, sign. Ch I 2, inv. č. 6298](https://digi.archives.cz/da/permalink?xid=be965c5a-f13c-102f-8255-0050568c0263) | matrika | 1666–1707 |  |  | 4 (N 4) |
-| [N Bílsko, Cakov, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Náklo, Nasobůrky, Nová Ves, Odrlice, Rozvadovice, Senice na Hané, Sobáčov, Vilémov, Víska 1614–1666, sig](https://digi.archives.cz/da/permalink?xid=be965cfa-f13c-102f-8255-0050568c0263) | matrika | 1614–1666 |  |  | 5 (N 5) |
+| [N Bílsko, Cakov, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Náklo, Nasobůrky, Nová Ves, Odrlice, Rozvadovice, Senice na Hané, Sobáčov, Vilémov, Víska 1614–1666, sig](https://digi.archives.cz/da/permalink?xid=be965cfa-f13c-102f-8255-0050568c0263) | matrika | 1614–1666 |  |  | 6 (N 6) |
 | [O, I-O Moravský Beroun, Čabová, Dětřichov nad Bystřicí, Nová Véska, Ondrášov, Sedm Dvorů, Stará Libavá 1740–1775, ř.-kat. farní úřad Moravský Beroun, sign. Dv VIII 11](https://digi.archives.cz/da/permalink?xid=be967e6a-f13c-102f-8255-0050568c0263) | matrika | 1740–1775 |  |  | 2 (O 2) |
 | [O, I-O Moravský Beroun, Čabová, Dětřichov nad Bystřicí, Nová Véska, Ondrášov, Sedm Dvorů, Stará Libavá 1776–1826, ř.-kat. farní úřad Moravský Beroun, sign. Dv VIII 12](https://digi.archives.cz/da/permalink?xid=be967f6e-f13c-102f-8255-0050568c0263) | matrika | 1776–1826 |  |  | 1 (O 1) |
 | [O Karlovec, Nová Pláň 1788–1851, ř.-kat. farní úřad Karlovec, sign. Dv V 3, inv. č. 6205](https://digi.archives.cz/da/permalink?xid=be968dce-f13c-102f-8255-0050568c0263) | matrika | 1788–1851 |  |  | 1 (O 1) |
