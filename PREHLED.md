@@ -4,7 +4,7 @@ Stav k 26. 12. 2026 (generuje `python tools/prehled.py`).
 
 - **5569 knih** (matrika 5399, sčítání lidu 73, pozemková kniha 46, soupis poddaných 13, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, rejstřík 3, noviny 3, kniha smluv 3, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, urbář 1, kronika 1, náhrobky 1)
 - **33 806 stran** převedených strojově (PERO OCR), **6 750 024 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **378 982 zápisů přečtených očima**: narození 153053, sňatky 59514, úmrtí 121347, převody gruntů 1354, soupisy 5903, katastrální mapy 42, jiné 37769
+- **379 439 zápisů přečtených očima**: narození 153262, sňatky 59514, úmrtí 121595, převody gruntů 1354, soupisy 5903, katastrální mapy 42, jiné 37769
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -5012,7 +5012,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N Vítkovice 1784–1842, sign. MO VII 1, inv. č. 1920](https://digi.archives.cz/da/permalink/be86ee50-f13c-102f-8255-0050568c0263) | matrika | 1784–1842 |  |  | 1 (N 1) |
 | [O Vítkovice 1784–1852, sign. MO VII 5](https://digi.archives.cz/da/permalink/be86f026-f13c-102f-8255-0050568c0263) | matrika | 1784–1852 |  |  | 1 (O 1) |
 | [N Hukovice 1784–1841, sign. NJ IV 1](https://digi.archives.cz/da/permalink?xid=be87246a-f13c-102f-8255-0050568c0263) | matrika | 1784–1841 |  |  | 3 (N 3) |
-| [Z Hukovice 1784–1873, sign. NJ IV 3, inv. č. 2031, s rejstříkem](https://digi.archives.cz/da/permalink?xid=be872546-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (Z 1) |
+| [Z Hukovice 1784–1873, sign. NJ IV 3, inv. č. 2031, s rejstříkem](https://digi.archives.cz/da/permalink?xid=be872546-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 249 (Z 249) |
 | [O Hukovice 1784–1897, sign. NJ IV 4, inv. č. 2032](https://digi.archives.cz/da/permalink?xid=be8725be-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 5 (O 5) |
 | [O Kunín 1834–1867, sign. NJ VI 5](https://digi.archives.cz/da/permalink?xid=be873180-f13c-102f-8255-0050568c0263) | matrika | 1834–1867 |  |  | 1 (O 1) |
 | [N fara Starý Jičín (Bernartice, Hůrka, Janovice, Jičina, Kojetín, Loučka, Palačov, Petřkovice, Starojická Lhota, Starý Jičín, Straník, Vlčnov) 1676–1763, sign. NJ X 2, inv. č. 2075](https://digi.archives.cz/da/permalink/be873cac-f13c-102f-8255-0050568c0263) | matrika | 1676–1763 |  |  | 1 (N 1) |
@@ -5473,7 +5473,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Valašské Meziříčí (fara), O Jarcová 1800–1895, sign. VM I 35, inv. č. 2198](https://digi.archives.cz/da/permalink/be877a6e-f13c-102f-8255-0050568c0263) | matrika | 1800–1895 |  |  | 7 (O 7) |
 | [Valašské Meziříčí (fara), O Krhová 1800–1889, sign. VM I 39, inv. č. 2202](https://digi.archives.cz/da/permalink/be877c44-f13c-102f-8255-0050568c0263) | matrika | 1800–1889 |  |  | 120 (O 120) |
 | [Valašské Meziříčí (fara), Z Jarcová 1800–1897, sign. VM I 44, inv. č. 2207](https://digi.archives.cz/da/permalink/be877e7e-f13c-102f-8255-0050568c0263) | matrika | 1800–1897 |  |  | 20 (Z 20) |
-| [Valašské Meziříčí (fara), N, I-N Bynina, Hrachovec, Jarcová, Jasenice, Juřinka, Krásno nad Bečvou, Krhová, Křivé, Mštěnovice, Oznice, Poličná, Valašské Meziříčí 1770–1799, sign. VM I 5, inv. č. 2168](https://digi.archives.cz/da/permalink/be876cae-f13c-102f-8255-0050568c0263) | matrika | 1770–1799 |  |  | 415 (N 415) |
+| [Valašské Meziříčí (fara), N, I-N Bynina, Hrachovec, Jarcová, Jasenice, Juřinka, Krásno nad Bečvou, Krhová, Křivé, Mštěnovice, Oznice, Poličná, Valašské Meziříčí 1770–1799, sign. VM I 5, inv. č. 2168](https://digi.archives.cz/da/permalink/be876cae-f13c-102f-8255-0050568c0263) | matrika | 1770–1799 |  |  | 624 (N 624) |
 | [Valašské Meziříčí (fara), O Krhová 1889–1922, sign. VM I 52, inv. č. 8780](https://digi.archives.cz/da/permalink/be8eff1e-f13c-102f-8255-0050568c0263) | matrika | 1889–1922 |  |  | 4 (O 4) |
 | [Valašské Meziříčí (fara), O Krásno nad Bečvou 1890–1929, sign. VM I 58, inv. č. 11985](https://digi.archives.cz/da/permalink/29e3f91ac933f2f4:-2641c770:149084a24a7:-7f66) | matrika | 1890–1929 |  |  | 1 (O 1) |
 | [Valašské Meziříčí (fara), N, I-N Krhová 1886–1912, sign. VM I 59, inv. č. 11982](https://digi.archives.cz/da/permalink/29e3f91ac933f2f4:-2641c770:149084a24a7:-7f65) | matrika | 1886–1912 |  |  | 1 (N 1) |
